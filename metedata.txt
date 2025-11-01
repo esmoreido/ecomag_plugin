@@ -1,0 +1,11 @@
+[general]
+name=PostgreSQL Query Tool
+qgisMinimumVersion=3.0
+description=Plugin for querying PostgreSQL database by shapefile attribute
+version=1.0
+author=Your Name
+email=your.email@example.com
+
+[server]
+experimental=False
+deprecated=False

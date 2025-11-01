@@ -1,0 +1,11 @@
+[general]
+name=ECOMAG Plugin
+qgisMinimumVersion=3.0
+description=Plugin for querying PostgreSQL database by shapefile attribute for ECOMAG model data preparation
+version=0.1
+author=Vsevolod Moreydo
+email=vsevolod.moreydo@iwp.ru
+
+[server]
+experimental=False
+deprecated=False
